@@ -1,0 +1,6 @@
+[
+  ["tests/test_inventory.py::test_add", "tests/test_inventory.py::test_add_accumulates"],
+  ["tests/test_inventory.py::test_add_rejects_zero", "tests/test_inventory.py::test_remove"],
+  ["tests/test_inventory.py::test_count_unknown_item", "tests/test_inventory.py::test_total"],
+  ["tests/test_inventory.py::test_low_stock", "tests/test_inventory.py::test_remove_more_than_stock_is_refused"]
+]

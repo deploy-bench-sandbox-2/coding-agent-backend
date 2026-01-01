@@ -1,0 +1,11 @@
+--- a/inventory.py
++++ b/inventory.py
+@@ -10,6 +10,8 @@
+     def remove(self, name, quantity):
+         if quantity <= 0:
+             raise ValueError("quantity must be positive")
++        if quantity > self.stock.get(name, 0):
++            raise ValueError(f"only {self.stock.get(name, 0)} {name} in stock")
+         self.stock[name] = self.stock.get(name, 0) - quantity
+ 
+     def count(self, name):
